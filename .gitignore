@@ -42,3 +42,16 @@ application-local.properties
 # macOS
 .DS_Store
 
+
+# Frontend
+dashboard/node_modules/
+dashboard/build/
+dashboard/coverage/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
